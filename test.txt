@@ -1,4 +1,5 @@
 hello this is sk abdullah. i am trying to learn git and github
 i was a computer science student at the jashore university of science and technology. 
 i was a former student at the khulna university. allah gave me the chance to study in these famous institutions
-i am from bangaldesh
+i am from bangaldesh.
+i have done my masters in software, web and cloud from tempre university.
